@@ -1,0 +1,33 @@
+#Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+#ETL Output Files (generated files)
+etl/Output/*
+!etl/Output/.gitkeep
+
+#Node modules
+node_modules/
+
+#Environment variables
+.env
+.env.local
+
+#IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#OS
+.DS_Store
+Thumbs.db
+
+#logs
+*.log
